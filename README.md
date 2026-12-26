@@ -2,7 +2,7 @@
 
 A collection of PowerShell scripts for Microsoft 365 administration and security auditing.
 
-Built and maintained by [Zahin Memon](https://www.zmemon.com) — Microsoft 365 Architect based in London. Scripts from the field, not from the docs.
+Built and maintained by [Zahin Memon](https://zmemon.com/microsoft-365-consultant/), a London-based Microsoft 365 consultant. I use these scripts to check tenant security settings.
 
 ---
 
